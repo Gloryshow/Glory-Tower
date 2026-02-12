@@ -2,13 +2,13 @@
 // Using CDN-loaded Firebase SDK with compat API (vanilla JS compatible)
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDDx0RhTZZCwAktYvOQ7-9Hlh5Fj-nF3X4",
-  authDomain: "abimbola-school-573eb.firebaseapp.com",
-  projectId: "abimbola-school-573eb",
-  storageBucket: "abimbola-school-573eb.firebasestorage.app",
-  messagingSenderId: "568959621612",
-  appId: "1:568959621612:web:d2e358626dd800294948c9",
-  measurementId: "G-96SET4YPWR"
+  apiKey: "AIzaSyArEXQ2-zYbkdK4euV0dXfnR52c8n_EBGM",
+  authDomain: "glory-tower.firebaseapp.com",
+  projectId: "glory-tower",
+  storageBucket: "glory-tower.firebasestorage.app",
+  messagingSenderId: "902101674573",
+  appId: "1:902101674573:web:671d46b723c2fdef0d0a04",
+  measurementId: "G-XHGMJDL6LD"
 };
 
 // Wait for Firebase SDK to load, then initialize
